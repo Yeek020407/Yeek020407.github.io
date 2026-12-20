@@ -28,7 +28,12 @@
       "studyType": "Bachelor of Computing in Computer Science with Honours",
       "startDate": "2021-08",
       "endDate": "2025-07",
-      "courses": ["Specialization - Artificial Intelligence", "CGPA: 4.61/5.00 (Highest Distinction)", "MOE Tuition Grant Holder", "CCDS Dean’s List (2023-2024, 2024-2025)"]
+      "courses": [
+        "Specialization - Artificial Intelligence",
+        "CGPA: 4.61/5.00 (Highest Distinction)",
+        "MOE Tuition Grant Holder",
+        "CCDS Dean’s List (2023-2024, 2024-2025)"
+      ]
     }
   ],
   "work": [
@@ -41,7 +46,6 @@
         "Architected a full-stack avatar receptionist application for Nanyang Business School using Flask and React.",
         "Established real-time, bidirectional communication between frontend and backend via WebSocket technology, enhancing user experience with seamless interactions.",
         "Crafted an LLM pipeline leveraging Retrieval-augmented generation (RAG) with function-calling capabilities, expanding the system’s ability to handle complex queries."
-
       ],
       "url": "https://avmedia.com.sg/"
     },
@@ -53,7 +57,6 @@
       "highlights": [
         "Devised a MongoDB-based scheduler within a Spring Boot microservice to manage retries of failed PDF reorientation tasks, ensuring reliable delivery to the callback server.",
         "Created a dynamic UI feature in jQuery and JavaScript, allowing users to customise their interface with Material Design preferences."
-
       ],
       "url": "https://www.integrosys.com/"
     },
@@ -66,7 +69,6 @@
         "Optimised a .NET application by refining Modbus communication between PLC and application, effectively reducing response times for remote accessing by over 50%.",
         "Integrated sewage treatment log storage on Azure, featuring a graphical representation of historical data.",
         "Developed an Azure Function with CRON-triggered monitoring to continuously assess system health, automatically dispatching email alerts for detected malfunctions or anomalies."
-
       ]
     }
   ],
@@ -96,8 +98,10 @@
     {
       "name": "Open Source Contribution to CVAT",
       "summary": "Contributed to the CVAT project by fixing a critical issue",
-      "highlights": ["Fixed the import of outside track shapes in Datumaro-based formats.",
-                      "Developed and integrated more than 10 robust test cases using Pytest."],
+      "highlights": [
+        "Fixed the import of outside track shapes in Datumaro-based formats.",
+        "Developed and integrated more than 10 robust test cases using Pytest."
+      ],
       "startDate": "2024-04",
       "endDate": "2024-05",
       "url": "https://github.com/cvat-ai/cvat/pull/7669"
@@ -183,47 +187,24 @@
     {
       "name": "Programming Languages",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Java",
-        "Python",
-        "JavaScript",
-        "C#",
-        "PostgreSQL"
-      ]
+      "keywords": ["Java", "Python", "JavaScript", "C#", "PostgreSQL"]
     },
     {
       "name": "Libraries & Frameworks",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Spring Boot",
-        "React",
-        "Hibernate",
-        "Django",
-        "jQuery"
-      ]
+      "keywords": ["Spring Boot", "React", "Hibernate", "Django", "jQuery"]
     }
   ],
   "interests": [
     {
       "name": "Software Engineering",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Distributed Systems",
-        "Microservices",
-        "Web Development",
-        "Database Management"
-      ]
+      "keywords": ["Distributed Systems", "Microservices", "Web Development", "Database Management"]
     },
     {
-      "name":"Artificial Intelligence",
+      "name": "Artificial Intelligence",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Computer Vision",
-        "Natural Language Processing",
-        "Neural Network",
-        "Diffusion Models",
-        "Large Language Models"
-      ]
+      "keywords": ["Computer Vision", "Natural Language Processing", "Neural Network", "Diffusion Models", "Large Language Models"]
     }
   ],
   "volunteer": [
@@ -234,7 +215,10 @@
       "url": "https://www.linkedin.com/company/rotaract-club-of-ntu/about/",
       "startDate": "2022-08",
       "endDate": "2024-07",
-      "highlights": ["Planned Ah Gong Ah Ma (AGAM) project, a community service endeavour aimed at enhancing the well-being of seniors residing in THK Beo Crescent.","Conducted door-to-door visits to elderly homes to raise awareness about the services and opportunities provided by the active ageing centre, CareElderly."]
+      "highlights": [
+        "Planned Ah Gong Ah Ma (AGAM) project, a community service endeavour aimed at enhancing the well-being of seniors residing in THK Beo Crescent.",
+        "Conducted door-to-door visits to elderly homes to raise awareness about the services and opportunities provided by the active ageing centre, CareElderly."
+      ]
     },
     {
       "organization": "Leo Club of SMJK Keat Hwa",
@@ -242,11 +226,12 @@
       "position": "President, Secretary, Assistant Secretary, IT Director",
       "startDate": "2015-08",
       "endDate": "2019-07",
-      "highlights": ["Awarded Regional Top Leo President in 2019 for District 308 B2 (Malaysia)",
-                    "Successfully organised a two-day event, Leolympics, and Leo Quiz, tailored for Leos across Region 2, culminating in the selection of regional representatives for the district-level competition.",
-                    "Spearheaded several impactful community service initiatives, including 'Celebrating Mid-Autumn with Rumah Superkids,' facilitating Blood Donation drives, and coordinating efforts for World Kidney Day"]
+      "highlights": [
+        "Awarded Regional Top Leo President in 2019 for District 308 B2 (Malaysia)",
+        "Successfully organised a two-day event, Leolympics, and Leo Quiz, tailored for Leos across Region 2, culminating in the selection of regional representatives for the district-level competition.",
+        "Spearheaded several impactful community service initiatives, including 'Celebrating Mid-Autumn with Rumah Superkids,' facilitating Blood Donation drives, and coordinating efforts for World Kidney Day"
+      ]
     }
-
   ],
   "languages": [
     {
