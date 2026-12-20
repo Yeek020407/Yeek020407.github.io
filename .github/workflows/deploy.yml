@@ -88,6 +88,10 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      - name: Check for broken links on site
+        uses: lycheeverse/lychee-action@v2.9.0
+        with:
+          args: --offline --root-dir "${{ github.workspace }}/_site" --no-progress '_site/**/*.html'
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4

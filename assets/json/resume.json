@@ -159,59 +159,27 @@
     {
       "name": "Programming Languages",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "C#",
-        "Java",
-        "Python",
-        "JavaScript",
-        "SQL"
-      ]
+      "keywords": ["C#", "Java", "Python", "JavaScript", "SQL"]
     },
     {
       "name": "Frameworks",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        ".NET Core",
-        "Spring Boot",
-        "Vue.js",
-        "React",
-        "Django",
-        "jQuery"
-      ]
+      "keywords": [".NET Core", "Spring Boot", "Vue.js", "React", "Django", "jQuery"]
     },
     {
       "name": "Databases & Caching",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Microsoft SQL Server",
-        "PostgreSQL",
-        "MongoDB",
-        "Redis"
-      ]
+      "keywords": ["Microsoft SQL Server", "PostgreSQL", "MongoDB", "Redis"]
     },
     {
       "name": "Infrastructure & Messaging",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Kubernetes",
-        "Docker",
-        "Linux",
-        "Git",
-        "AWS",
-        "Azure",
-        "Kafka",
-        "Google Cloud Pub/Sub"
-      ]
+      "keywords": ["Kubernetes", "Docker", "Linux", "Git", "AWS", "Azure", "Kafka", "Google Cloud Pub/Sub"]
     },
     {
       "name": "Testing & Development Workflow",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "k6",
-        "Grafana",
-        "Claude agents",
-        "Test-driven development (TDD)"
-      ]
+      "keywords": ["k6", "Grafana", "Claude agents", "Test-driven development (TDD)"]
     }
   ],
   "certificates": [
@@ -248,23 +216,12 @@
     {
       "name": "Software Engineering",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Distributed Systems",
-        "Microservices",
-        "Web Development",
-        "Database Management"
-      ]
+      "keywords": ["Distributed Systems", "Microservices", "Web Development", "Database Management"]
     },
     {
       "name": "Artificial Intelligence",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Computer Vision",
-        "Natural Language Processing",
-        "Neural Network",
-        "Diffusion Models",
-        "Large Language Models"
-      ]
+      "keywords": ["Computer Vision", "Natural Language Processing", "Neural Network", "Diffusion Models", "Large Language Models"]
     }
   ],
   "volunteer": [
